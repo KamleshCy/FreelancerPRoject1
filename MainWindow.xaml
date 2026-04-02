@@ -1,0 +1,61 @@
+﻿<Window x:Class="FreelancePlatform.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Freelance Platform - Login/Register"
+        Height="475" Width="825"
+        WindowStartupLocation="CenterScreen"
+        Background="#f4f6f9">
+
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- LOGIN PANEL -->
+        <Border Grid.Column="0" CornerRadius="10" Background="White" Padding="20" Margin="10" BorderBrush="#ddd" BorderThickness="1" >
+            <StackPanel>
+                <TextBlock Text="Login" FontSize="22" FontWeight="Bold" Foreground="#2c3e50" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Username:"/>
+                <TextBox x:Name="LoginUsername" Margin="0,5,0,15" Height="30"/>
+
+                <TextBlock Text="Password:"/>
+                <PasswordBox x:Name="LoginPassword" Margin="0,5,0,15" Height="30"/>
+
+                <Button Content="Login" Background="#2ecc71" Foreground="White" Height="35"
+                        FontWeight="Bold" Click="OnLogin"/>
+
+                <TextBlock x:Name="LoginMessage" Foreground="Red" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- REGISTER PANEL -->
+        <Border Grid.Column="1" CornerRadius="10" Background="White" Padding="20" Margin="10" BorderBrush="#ddd" BorderThickness="1" >
+            <StackPanel>
+                <TextBlock Text="Register" FontSize="22" FontWeight="Bold" Foreground="#2c3e50" Margin="0,0,0,20"/>
+
+                <TextBlock Text="Role:"/>
+                <ComboBox x:Name="RegRole" Margin="0,5,0,15" Height="30">
+                    <ComboBoxItem Content="Freelancer"/>
+                    <ComboBoxItem Content="Client"/>
+                </ComboBox>
+
+                <TextBlock Text="Username:"/>
+                <TextBox x:Name="RegUsername" Margin="0,5,0,15" Height="30"/>
+
+                <TextBlock Text="Password:"/>
+                <PasswordBox x:Name="RegPassword" Margin="0,5,0,15" Height="30"/>
+
+                <TextBlock Text="Confirm Password:"/>
+                <PasswordBox x:Name="RegConfirmPassword" Margin="0,5,0,15" Height="30"/>
+
+                <Button Content="Register" Background="#3498db" Foreground="White" Height="35"
+                        FontWeight="Bold" Click="OnRegister"/>
+
+                <TextBlock x:Name="RegMessage" Foreground="Red" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
+
